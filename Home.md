@@ -25,3 +25,14 @@ Current progress:
 - SCPH-10350: Finished
 - SCPH-10281: WIP
 - Game Star: Pending
+
+----------
+
+# Main Board Compatibility
+
+Currently, this project is compatible with the following known board revs:
+- BA-006 1-688-291-12
+- BA-005 1-688-038-11
+
+WIP:
+- YM-013 1-685-580-11
